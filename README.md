@@ -61,3 +61,30 @@ Proyek saat ini berada pada tahap perencanaan dan dokumentasi kebutuhan mengguna
 - Jenis: UTS Praktik GitHub
 - Mata Kuliah: Proyek Perangkat Lunak (INF 224102)
 - Repository: Public
+
+## Cara Menjalankan Proyek
+
+### Persyaratan
+- Git
+- Web browser
+- Koneksi internet
+
+### Langkah Menjalankan
+1. Buka terminal atau PowerShell.
+2. Clone repository KantinKita:
+   ```bash
+   git clone https://github.com/ahlanriyadi-bot/uts-kantinkita-24312004.git
+   ```
+3. Masuk ke folder proyek:
+   ```bash
+   cd uts-kantinkita-24312004
+   ```
+4. Buka folder proyek menggunakan editor kode seperti Visual Studio Code.
+5. Jalankan aplikasi sesuai konfigurasi dan teknologi yang digunakan dalam proyek.
+
+### Cara Menggunakan
+1. Buka aplikasi KantinKita melalui browser setelah aplikasi berhasil dijalankan.
+2. Lakukan registrasi atau login jika fitur akun tersedia.
+3. Lihat daftar menu yang tersedia.
+4. Pilih produk yang ingin dipesan.
+5. Ikuti proses pemesanan yang tersedia pada aplikasi.
