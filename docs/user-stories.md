@@ -2,7 +2,7 @@
 
 
 
-Dokumen ini berisi kebutuhan sistem berdasarkan sudut pandang pengguna KantinKita.
+Dokumen ini berisi kebutuhan sistem berdasarkan sudut pandang pengguna KantinKita beserta tingkat prioritasnya.
 
 
 
@@ -16,7 +16,9 @@ Dokumen ini berisi kebutuhan sistem berdasarkan sudut pandang pengguna KantinKit
 
 
 
-\*\*Issue terkait:\*\* #1
+\*\*Issue terkait:\*\* #1  
+
+\*\*Prioritas:\*\* Tinggi
 
 
 
@@ -30,7 +32,9 @@ Dokumen ini berisi kebutuhan sistem berdasarkan sudut pandang pengguna KantinKit
 
 
 
-\*\*Issue terkait:\*\* #2
+\*\*Issue terkait:\*\* #2  
+
+\*\*Prioritas:\*\* Tinggi
 
 
 
@@ -44,7 +48,9 @@ Dokumen ini berisi kebutuhan sistem berdasarkan sudut pandang pengguna KantinKit
 
 
 
-\*\*Issue terkait:\*\* #3
+\*\*Issue terkait:\*\* #3  
+
+\*\*Prioritas:\*\* Tinggi
 
 
 
@@ -58,7 +64,9 @@ Dokumen ini berisi kebutuhan sistem berdasarkan sudut pandang pengguna KantinKit
 
 
 
-\*\*Issue terkait:\*\* #4
+\*\*Issue terkait:\*\* #4  
+
+\*\*Prioritas:\*\* Tinggi
 
 
 
@@ -72,5 +80,7 @@ Dokumen ini berisi kebutuhan sistem berdasarkan sudut pandang pengguna KantinKit
 
 
 
-\*\*Issue terkait:\*\* #5
+\*\*Issue terkait:\*\* #5  
+
+\*\*Prioritas:\*\* Sedang
 
